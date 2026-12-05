@@ -8,7 +8,7 @@ export default function QrCode({ value, size = 160, color = '#32106b', className
   useEffect(() => {
     let alive = true;
     QRCode.toString(value, { type: 'svg', margin: 0, errorCorrectionLevel: 'M', color: { dark: color, light: '#ffffff' } })
-      .then((s) => alive && setSvg(s))
+      .then((s) => alive && setSvg(s.replace('<svg ', '<svg width="100%" height="100%" ')))
       .catch(() => alive && setSvg(''));
     return () => {
       alive = false;
@@ -20,7 +20,7 @@ export default function QrCode({ value, size = 160, color = '#32106b', className
       role="img"
       aria-label={value}
       className={className}
-      style={{ width: size, height: size }}
+      style={typeof size === 'number' ? { width: size, height: size } : undefined}
       // generated locally by the qrcode library from our own URL
       dangerouslySetInnerHTML={{ __html: svg }}
     />

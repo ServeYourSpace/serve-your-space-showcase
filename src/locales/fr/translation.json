@@ -657,11 +657,11 @@
     "offlineText": "Réessayez dans quelques instants.",
     "demo": "Exemple : ce profil n'est pas réel",
     "badge": {
-      "kicker": "Prestataire vérifié",
-      "scan": "Scannez pour voir mes avis",
       "print": "Imprimer le badge",
       "back": "Retour au profil",
-      "printHint": "4 badges par page A4, à découper (9 cm). Activez « Graphiques d'arrière-plan » dans l'impression."
+      "printHint": "3 badges par page A4 (5,4 × 8,6 cm), recto et verso côte à côte : découpez, puis collez dos à dos ou glissez dans un porte-badge. Activez « Graphiques d'arrière-plan ».",
+      "tagline": "votre assistant jusqu'à la solution",
+      "seeProfile": "Voir mon profil :"
     }
   }
 }

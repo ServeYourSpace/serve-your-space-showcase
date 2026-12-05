@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { useParams, useSearchParams } from 'react-router-dom';
 import Button from '../components/Button';
 import StoreBadges from '../components/StoreBadges';
-import BadgeCard from '../components/badge/BadgeCard';
+import BadgeCard, { BadgeBack, BadgeFront } from '../components/badge/BadgeCard';
 import Stars from '../components/badge/Stars';
 import { useLanguage } from '../context/LanguageContext';
 import { SAMPLE_PROFILE, fetchPublicProfile, photoUrl } from '../data/publicProfile';
@@ -183,7 +183,7 @@ function Profile({ profile }) {
 
       {/* ── Badge + appel à l'action ── */}
       <section className="mt-12 grid items-center gap-8 sm:grid-cols-2">
-        <BadgeCard profile={profile} />
+        <BadgeCard profile={profile} className="mx-auto w-full max-w-sm" />
         <div>
           <h2 className="font-display text-2xl font-bold">{t('profile.ctaTitle', { name: profile.prenom })}</h2>
           <p className="mt-2 text-muted">{t('profile.ctaText')}</p>
@@ -214,17 +214,17 @@ function Stat({ value, label, children }) {
   );
 }
 
-/** A4 sheet with 4 badges to cut out (≈ 9 cm wide each). */
+/** A4 sheet: 3 badges, front and back side by side (54 x 86 mm each), to cut out and glue back to back. */
 function PrintSheet({ profile }) {
   const { t } = useTranslation();
   useEffect(() => {
-    const id = window.setTimeout(() => window.print(), 900);
+    const id = window.setTimeout(() => window.print(), 1200);
     return () => window.clearTimeout(id);
   }, []);
   return (
     <div className="print-sheet bg-white p-6 text-black">
       <style>{`
-        @page { size: A4; margin: 12mm; }
+        @page { size: A4; margin: 10mm; }
         @media print {
           body * { visibility: hidden; }
           .print-sheet, .print-sheet * { visibility: visible; }
@@ -239,9 +239,12 @@ function PrintSheet({ profile }) {
         <a href="?" className="text-sm underline">{t('profile.badge.back')}</a>
         <span className="text-sm text-neutral-500">{t('profile.badge.printHint')}</span>
       </div>
-      <div className="grid grid-cols-2 gap-[8mm]" style={{ width: '186mm' }}>
-        {[0, 1, 2, 3].map((i) => (
-          <BadgeCard key={i} profile={profile} variant="print" className="w-[89mm] rounded-[14px] border border-dashed border-neutral-300" />
+      <div className="flex flex-col gap-[6mm]">
+        {[0, 1, 2].map((i) => (
+          <div key={i} className="flex gap-[4mm]">
+            <BadgeFront profile={profile} className="!w-[54mm] shrink-0 rounded-[3mm] outline-dashed outline-1 outline-neutral-300" />
+            <BadgeBack profile={profile} className="!w-[54mm] shrink-0 rounded-[3mm] outline-dashed outline-1 outline-neutral-300" />
+          </div>
         ))}
       </div>
     </div>
