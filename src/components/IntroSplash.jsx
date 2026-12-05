@@ -11,6 +11,8 @@ const MASK = 'radial-gradient(closest-side, #000 62%, transparent 100%)';
 function shouldPlay() {
   try {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return false;
+    // A client scanning a provider's QR badge wants the profile right away.
+    if (window.location.pathname.startsWith('/p/')) return false;
     return window.sessionStorage.getItem(KEY) !== '1';
   } catch {
     return false;

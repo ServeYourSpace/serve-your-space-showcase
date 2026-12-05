@@ -638,5 +638,45 @@
     "cta": {
       "description": "انضم إلى ServeYourSpace كمقدم خدمة واعثر على عملاء جدد بالقرب منك."
     }
+  },
+  "profile": {
+    "metaTitle": "ملف مقدم الخدمة",
+    "verified": "هوية موثّقة",
+    "newProvider": "جديد على ServeYourSpace",
+    "reviewsCount_zero": "{{count}} تقييم",
+    "reviewsCount_one": "تقييم واحد",
+    "reviewsCount_two": "تقييمان",
+    "reviewsCount_few": "{{count}} تقييمات",
+    "reviewsCount_many": "{{count}} تقييما",
+    "reviewsCount_other": "{{count}} تقييم",
+    "experience_zero": "{{count}} سنة خبرة",
+    "experience_one": "سنة خبرة",
+    "experience_two": "سنتان من الخبرة",
+    "experience_few": "{{count}} سنوات خبرة",
+    "experience_many": "{{count}} سنة خبرة",
+    "experience_other": "{{count}} سنة خبرة",
+    "memberSince": "عضو منذ {{date}}",
+    "rating": "متوسط التقييم",
+    "reviewsLabel": "آراء الزبناء",
+    "missionsDone": "مهام منجزة",
+    "reviewsTitle": "ماذا يقول زبناؤه",
+    "noReviews": "لا توجد تقييمات بعد: انضم مقدم الخدمة حديثا إلى ServeYourSpace.",
+    "anonymous": "زبون",
+    "verifiedMission": "مهمة منجزة عبر التطبيق",
+    "ctaTitle": "احجز {{name}} في التطبيق",
+    "ctaText": "صف حاجتك، استقبل العروض وتابع المهمة مباشرة.",
+    "trustNote": "فقط الزبناء الذين أنهوا مهمة مع مقدم الخدمة هذا يمكنهم ترك تقييم.",
+    "notFound": "الملف غير موجود",
+    "notFoundText": "رمز QR هذا لا يطابق أي مقدم خدمة نشط.",
+    "offline": "الملف غير متاح مؤقتا",
+    "offlineText": "حاول مرة أخرى بعد لحظات.",
+    "demo": "مثال: هذا الملف ليس حقيقيا",
+    "badge": {
+      "kicker": "مقدم خدمة موثّق",
+      "scan": "امسح لرؤية تقييماتي",
+      "print": "طباعة الشارة",
+      "back": "العودة إلى الملف",
+      "printHint": "4 شارات في كل صفحة A4 للقص (9 سم). فعّل «رسومات الخلفية» في إعدادات الطباعة."
+    }
   }
 }

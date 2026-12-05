@@ -631,5 +631,37 @@
     "cta": {
       "description": "Rejoignez ServeYourSpace en tant que prestataire et trouvez de nouveaux clients près de chez vous."
     }
+  },
+  "profile": {
+    "metaTitle": "Profil prestataire",
+    "verified": "Identité vérifiée",
+    "newProvider": "Nouveau sur ServeYourSpace",
+    "reviewsCount_one": "{{count}} avis",
+    "reviewsCount_other": "{{count}} avis",
+    "experience_one": "{{count}} an d'expérience",
+    "experience_other": "{{count}} ans d'expérience",
+    "memberSince": "Membre depuis {{date}}",
+    "rating": "Note moyenne",
+    "reviewsLabel": "Avis clients",
+    "missionsDone": "Missions terminées",
+    "reviewsTitle": "Ce que disent ses clients",
+    "noReviews": "Pas encore d'avis : ce prestataire vient d'arriver sur ServeYourSpace.",
+    "anonymous": "Client",
+    "verifiedMission": "Mission réalisée via l'app",
+    "ctaTitle": "Réservez {{name}} dans l'app",
+    "ctaText": "Décrivez votre besoin, recevez des offres et suivez la mission en direct.",
+    "trustNote": "Seuls les clients ayant terminé une mission avec ce prestataire peuvent laisser un avis.",
+    "notFound": "Profil introuvable",
+    "notFoundText": "Ce QR code ne correspond à aucun prestataire actif.",
+    "offline": "Profil momentanément indisponible",
+    "offlineText": "Réessayez dans quelques instants.",
+    "demo": "Exemple : ce profil n'est pas réel",
+    "badge": {
+      "kicker": "Prestataire vérifié",
+      "scan": "Scannez pour voir mes avis",
+      "print": "Imprimer le badge",
+      "back": "Retour au profil",
+      "printHint": "4 badges par page A4, à découper (9 cm). Activez « Graphiques d'arrière-plan » dans l'impression."
+    }
   }
 }
