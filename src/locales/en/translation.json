@@ -454,7 +454,8 @@
     "becomePro": "Become a provider",
     "pro": "PRO!",
     "follow": "Follow us",
-    "downloadTitle": "Download the ServeYourSpace app for a better experience!"
+    "downloadTitle": "Download the ServeYourSpace app for a better experience!",
+    "deleteAccount": "Delete my account"
   },
   "mock": {
     "categories": {
