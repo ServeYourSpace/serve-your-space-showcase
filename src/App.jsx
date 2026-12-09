@@ -7,6 +7,7 @@ import MainLayout from './layouts/MainLayout';
 import HomePage from './pages/HomePage';
 import LegalPage from './pages/LegalPage';
 import NotFoundPage from './pages/NotFoundPage';
+import PublicProfilePage from './pages/PublicProfilePage';
 import ServiceDetailPage from './pages/ServiceDetailPage';
 import { smoothScrollTo } from './utils/smoothScroll';
 
@@ -22,6 +23,7 @@ function ScrollReset() {
 
 export default function App() {
   const { language } = useLanguage();
+  const { pathname, search } = useLocation();
 
   // Text length changes with the language: recompute pinned/scrubbed scroll positions.
   useEffect(() => {
@@ -33,6 +35,15 @@ export default function App() {
     if (document.fonts?.ready) document.fonts.ready.then(() => ScrollTrigger.refresh());
   }, []);
 
+  // Printable badge sheet (/p/:code?print=1): no navbar, footer or intro video.
+  if (pathname.startsWith('/p/') && new URLSearchParams(search).get('print') === '1') {
+    return (
+      <Routes>
+        <Route path="/p/:code" element={<PublicProfilePage />} />
+      </Routes>
+    );
+  }
+
   return (
     <MotionConfig reducedMotion="user">
       <ScrollReset />
@@ -43,6 +54,8 @@ export default function App() {
           <Route path="/confidentialite" element={<LegalPage kind="privacy" />} />
           <Route path="/cgu" element={<LegalPage kind="terms" />} />
           <Route path="/suppression-compte" element={<LegalPage kind="deletion" />} />
+          {/* Public provider profile, opened by the QR code on the provider's badge */}
+          <Route path="/p/:code" element={<PublicProfilePage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </MainLayout>

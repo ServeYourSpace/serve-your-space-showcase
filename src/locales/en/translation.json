@@ -632,5 +632,37 @@
     "cta": {
       "description": "Join ServeYourSpace as a provider and find new customers near you."
     }
+  },
+  "profile": {
+    "metaTitle": "Provider profile",
+    "verified": "ID verified",
+    "newProvider": "New on ServeYourSpace",
+    "reviewsCount_one": "{{count}} review",
+    "reviewsCount_other": "{{count}} reviews",
+    "experience_one": "{{count}} year of experience",
+    "experience_other": "{{count}} years of experience",
+    "memberSince": "Member since {{date}}",
+    "rating": "Average rating",
+    "reviewsLabel": "Client reviews",
+    "missionsDone": "Jobs completed",
+    "reviewsTitle": "What clients say",
+    "noReviews": "No reviews yet: this provider just joined ServeYourSpace.",
+    "anonymous": "Client",
+    "verifiedMission": "Job booked through the app",
+    "ctaTitle": "Book {{name}} in the app",
+    "ctaText": "Describe what you need, get offers and follow the job live.",
+    "trustNote": "Only clients who completed a job with this provider can leave a review.",
+    "notFound": "Profile not found",
+    "notFoundText": "This QR code doesn't match any active provider.",
+    "offline": "Profile temporarily unavailable",
+    "offlineText": "Please try again in a moment.",
+    "demo": "Example: this profile is not real",
+    "badge": {
+      "print": "Print the badge",
+      "back": "Back to profile",
+      "printHint": "3 badges per A4 page (5.4 × 8.6 cm), front and back side by side: cut out, then glue back to back or slip into a badge holder. Turn on “Background graphics”.",
+      "tagline": "your assistant all the way to the fix",
+      "seeProfile": "See my profile:"
+    }
   }
 }
