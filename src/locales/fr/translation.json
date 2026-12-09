@@ -454,7 +454,8 @@
     "becomePro": "Devenir prestataire",
     "pro": "PRO !",
     "follow": "Suivez-nous",
-    "downloadTitle": "Téléchargez l'application ServeYourSpace pour une meilleure expérience !"
+    "downloadTitle": "Téléchargez l'application ServeYourSpace pour une meilleure expérience !",
+    "deleteAccount": "Supprimer mon compte"
   },
   "mock": {
     "categories": {

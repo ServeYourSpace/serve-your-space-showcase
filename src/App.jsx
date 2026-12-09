@@ -53,6 +53,7 @@ export default function App() {
           <Route path="/services/:serviceKey" element={<ServiceDetailPage />} />
           <Route path="/confidentialite" element={<LegalPage kind="privacy" />} />
           <Route path="/cgu" element={<LegalPage kind="terms" />} />
+          <Route path="/suppression-compte" element={<LegalPage kind="deletion" />} />
           {/* Public provider profile, opened by the QR code on the provider's badge */}
           <Route path="/p/:code" element={<PublicProfilePage />} />
           <Route path="*" element={<NotFoundPage />} />
